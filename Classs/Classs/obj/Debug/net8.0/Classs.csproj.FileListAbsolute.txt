@@ -1,0 +1,14 @@
+C:\Users\hasan\Desktop\Classs\Classs\obj\Debug\net8.0\Classs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hasan\Desktop\Classs\Classs\obj\Debug\net8.0\Classs.AssemblyInfoInputs.cache
+C:\Users\hasan\Desktop\Classs\Classs\obj\Debug\net8.0\Classs.AssemblyInfo.cs
+C:\Users\hasan\Desktop\Classs\Classs\obj\Debug\net8.0\Classs.csproj.CoreCompileInputs.cache
+C:\Users\hasan\Desktop\Classs\Classs\bin\Debug\net8.0\Classs.exe
+C:\Users\hasan\Desktop\Classs\Classs\bin\Debug\net8.0\Classs.deps.json
+C:\Users\hasan\Desktop\Classs\Classs\bin\Debug\net8.0\Classs.runtimeconfig.json
+C:\Users\hasan\Desktop\Classs\Classs\bin\Debug\net8.0\Classs.dll
+C:\Users\hasan\Desktop\Classs\Classs\bin\Debug\net8.0\Classs.pdb
+C:\Users\hasan\Desktop\Classs\Classs\obj\Debug\net8.0\Classs.dll
+C:\Users\hasan\Desktop\Classs\Classs\obj\Debug\net8.0\refint\Classs.dll
+C:\Users\hasan\Desktop\Classs\Classs\obj\Debug\net8.0\Classs.pdb
+C:\Users\hasan\Desktop\Classs\Classs\obj\Debug\net8.0\Classs.genruntimeconfig.cache
+C:\Users\hasan\Desktop\Classs\Classs\obj\Debug\net8.0\ref\Classs.dll
